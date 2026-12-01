@@ -1,0 +1,3 @@
+Liam Xander G. Nacaytuna
+
+Abstraction is to keep the complex parts of a process hidden and the simple/easy parts needed to know visible to not cause confusion.
